@@ -1,0 +1,12 @@
+package com.example.icetask3.data
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "memes")
+data class Meme(
+    @PrimaryKey val id: String,
+    val title: String,
+    val imageUrl: String,
+    val timestamp: Long
+)
